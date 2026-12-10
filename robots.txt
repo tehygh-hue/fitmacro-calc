@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fitmacro-calc.dynv6.net/sitemap.xml
